@@ -7,8 +7,9 @@ There are 5 main GavelScript types right now.
 | Double | This can store any double, arithmetic can also be done on these |
 | String | Stores a length of characters. In the VM these are just a normal C-String. | 
 | Boolean | Stores true or false. Can be used in if statments for some simple control-flow |
+| Table | These are the basis for data structures |
 | C Function | These are C Functions set by your C++ program. |
-| Table | These are the basis for data structures in GScript. |
+| Objection | These are not used in the scripting environment (yet) |
 | NULL | This is used for uninitalized variables and for functions that have no return values |
 
 For example, to create a string use
