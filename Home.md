@@ -4,4 +4,4 @@ A basic synopsis of GavelScript:
 - [Intro to GavelScript](Intro-to-GavelScript)
 - [Syntax](Syntax)
 - [Standard libraries]()
-- [C API]()
+- [C API](C-API)
