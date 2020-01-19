@@ -21,6 +21,13 @@ print((2 + 2) * 4);
 ```
 > 8.00000
 
+There's also support for inversing double values. For example, to inverse a double variable, just put a - operator in front of the identifier.
+```lua
+doubleTest = 20;
+print(-doubleTest, " ", doubleTest);
+```
+> -20.00000 20.00000
+
 You can also easily concatenate strings to other strings useing the + (Addition operator).
 ```lua
 print("Hello W" + "orld");

@@ -14,4 +14,9 @@ Some features include:
 - [X] Debug & Error handling
 - [ ] Order of operations for boolean, and arithmetic operators
 
-> NOTICE: Error-handling is still experimental, don't expect it to be correct 100% of the time. Even line numbers can be wrong. If you run into an issue, 99% of the time it's probably gavel's fault.
+> NOTICE: This wiki is still in development, so most documentation is missing.
+
+A basic synopsis of this wiki is:
+- [Syntax](Syntax)
+- [Standard libraries](Standard-Libraries)
+- [C API](C-API)

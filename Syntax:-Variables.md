@@ -21,8 +21,3 @@ or maybe you wanna know the answer to life the universe and everything
 ```lua
 doubleTest = 42;
 ```
-
-There's also support for inversing double values. For example, to inverse doubleTest, just put a negative in front of the identifier.
-```lua
-print(-doubleTest, " ", doubleTest);
-```

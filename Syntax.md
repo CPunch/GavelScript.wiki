@@ -6,3 +6,20 @@ List of topics covered in this section:
 - [Functions](Syntax%3A-Functions): Function definitions, C Functions, calling, returning, etc.
 - [Control statements](Syntax%3A-Control-Statements): Loops, If statements, etc.
 - [Data Structures](Syntax%3A-Data-Structures): Tables :eyes:
+
+## Examples
+
+Factorial demo:
+```lua
+function fact(i) 
+    if i == 1 then
+        return 1;
+    else
+        return i*fact(i-1);
+    end
+end
+
+x = 5;
+print("The factorial of " + x + " is " + fact(x));
+```
+> The factorial of 5 is 120

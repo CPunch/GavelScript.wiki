@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Intro to GavelScript](./Intro-to-GavelScript)
+  * [C API](./C-API)
   * [Syntax](./Syntax)
     * [Control Statements](./Syntax%3A-Control-Statements)
     * [Data Structures](./Syntax%3A-Data-Structures)
