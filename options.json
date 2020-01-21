@@ -7,7 +7,9 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "About.md",
+      "Syntax.md",
+      "C-API.md"
     ]
   },
   "separator": ":-",
