@@ -1,7 +1,8 @@
 GValues are the base class for all datatypes in GavelScript. The type information is stored in a member called 'type.'
 
 GValue.type will be one of these enums (GAVEL_TYPE)
-| Name | Descripting |
+
+| Name | Description |
 | --- | --- |
 | GAVEL_TNULL | This type is a representation of a None datatype |
 | GAVEL_TBOOLEAN | Represents a bool value |
@@ -12,6 +13,7 @@ GValue.type will be one of these enums (GAVEL_TYPE)
 | GAVEL_TTABLE | GavelScript's [basic data structure](Syntax%3A-Data-Structures) |
 
 A basic synopsis of the GValue class:
+
 | Member | Description |
 | --- | --- |
 | BYTE type | Tells the GVM what datatype it is (SEE GAVEL_TYPE), however for custom GValue types refrain from using 0-6 |
@@ -28,6 +30,7 @@ A basic synopsis of the GValue class:
 > NOTE: Currently GValue.getHash() is not guaranteed to be unique!
 
 There are some very useful macros for easily turning GValues into primitive c++ datatypes.
+
 | Type | Get Macro | Create Macro | C++ Datatype | 
 | --- | --- | --- | --- |
 | GAVEL_TNULL | N/A | N/A |
