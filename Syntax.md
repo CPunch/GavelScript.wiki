@@ -11,15 +11,19 @@ List of topics covered in this section:
 
 Factorial demo:
 ```lua
-function fact(i) 
-    if i == 1 then
-        return 1;
-    else
-        return i*fact(i-1);
+var i = 1000
+while i > 0 do
+    i = i - 1
+    var z = 100
+    while (z > 1) do
+        z = z - 1
+        var total = 1
+        var x = z
+        while (x > 1) do
+            total = total * x
+            x = x - 1
+        end
     end
 end
-
-x = 5;
-print("The factorial of " + x + " is " + fact(x));
 ```
 > The factorial of 5 is 120

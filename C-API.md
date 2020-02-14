@@ -9,7 +9,7 @@ List of topics covered for this section include:
 
 Here's some documentation for specific classes: (TODO)
 - [GValue](C-API%3A-GValue): Documentation for the GValue class
-- [GState](C-API%3A-GState)
+- [GState](C-API%3A-GState): Documentation for the GState class
 - [GStack](C-API%3A-GStack)
 - [GChunk](C-API%3A-GChunk)
 - [GavelSerializer/GavelDeserializer](C-API%3A-GSerialize)
