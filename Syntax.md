@@ -10,20 +10,16 @@ List of topics covered in this section:
 ## Examples
 
 Factorial demo:
-```lua
-var i = 1000
-while i > 0 do
-    i = i - 1
-    var z = 100
-    while (z > 1) do
-        z = z - 1
-        var total = 1
-        var x = z
-        while (x > 1) do
-            total = total * x
-            x = x - 1
-        end
-    end
-end
 ```
-> The factorial of 5 is 120
+function fact(num)
+    local total = 1
+    for (var i = num; i > 1; i=i-1) do
+        total = total * i
+    end
+    return total
+end
+
+var x = 5
+print("The factorial of ", x, " is ", fact(x))
+```
+> The factorial of 5 is 120.0000

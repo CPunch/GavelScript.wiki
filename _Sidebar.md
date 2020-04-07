@@ -1,5 +1,6 @@
   * [About](./About)
   * [Syntax](./Syntax)
+    * [Variables](./Syntax%3A-Variables)
   * [C API](./C-API)
     * [Setup](./C-API%3A-Setup)
 
