@@ -19,6 +19,7 @@ print(res / 2)
 These operators expect 2 values and produce a Boolean result
 
 | Name | Operator | Example | Result |
+| --- | --- | --- | --- |
 | Equals | == | `1 == 2` | `false` |
 | Not Equals | != | `1 != 2` | `true` |
 | Less Than | < | `1 < 2` | `true` |
@@ -37,12 +38,14 @@ print(res != true)
 These take a single value.
 
 | Name | Operator | Example | Result |
+| --- | --- | --- | --- |
 | Not | ! | `!true` | `false` |
 | Negate | - | `-(2-3)` | `1` |
 
 ## Conditional Operators
 
 | Name | Operator | Example | Result |
+| --- | --- | --- | --- |
 | And | and | `false and true` | `false` |
 | Or | or | `false or true` | `true` |
 
