@@ -8,10 +8,8 @@
     "exclude": [],
     "order": [
       "About.md",
-      "Syntax:-Variables.md",
       "Syntax.md",
-      "C-API.md",
-      "C-API:-Setup.md"
+      "C-API.md"
     ]
   },
   "separator": ":-",
