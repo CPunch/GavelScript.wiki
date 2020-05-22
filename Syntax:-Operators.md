@@ -60,3 +60,9 @@ if "hello" == "hello" or false then
 end
 ```
 > Hello world!
+
+## Misc. Operators
+| Name | Operator | Description | Example |
+| --- | --- | --- | --- |
+| End of statment | `;` | Define an end of a statement without making a new line. | `var i = 120; print(i)` |
+| Single line comment | `//` | Mark the rest of a line as a comment for the scripter. | `print("hello world!") // outputs to the screen` |

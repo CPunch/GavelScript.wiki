@@ -1,5 +1,7 @@
   * [About](./About)
   * [Syntax](./Syntax)
+    * [Control Statements](./Syntax%3A-Control-Statements)
+    * [Functions](./Syntax%3A-Functions)
     * [Operators](./Syntax%3A-Operators)
     * [Variables](./Syntax%3A-Variables)
   * [C API](./C-API)

@@ -1,11 +1,15 @@
-## Datatypes
+## Variables
+Variables let you assign values to identifiers you & the computer can easily keep track of. Much like in mathematics, variables let you hold information! 
 
-GavelScript is a dynamically typed language, meaning that each variable can change datatypes at your command! The syntax to define a variable starts with the 'var' keyword (or another scope-defining keyword which you'll read about later on), next is the identifier, then '=' and your data!
+The syntax to define a variable starts with the 'var' keyword (or another scope-defining keyword which you'll read about later on), next is the identifier, then '=' and your data!
 
 For example:
 ```
 var x = 1
 ```
+
+## Datatypes
+GavelScript is a dynamically typed language, meaning that each variable can change datatypes at your command!
 
 A full list of supported datatypes are:
 
