@@ -60,3 +60,29 @@ for (var i = 0; i < 10; i++) do
 end
 ```
 > 0123456789
+
+You can also easily loop over the key/value pairs of a table using a for loop.
+
+The syntax is simple, `for (` key identifier `, ` value identifer ` in ` table `) do` code `end`
+```
+for (i, v in {"hello": "world!", 1: "yaay!", "ok": 2}) do
+    print(i + " : " + v)
+end
+```
+> hello : world!
+> 1 : yaay!
+> ok : 2
+
+```
+var test = {}
+test[1337] = "le3t"
+test["hello"] = "world!"
+test[1] = "hahahah"
+
+for (i, v in test) do
+    print(i, v)
+end
+```
+> 1337le3t
+> helloworld!
+> 1hahahah

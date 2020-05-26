@@ -34,13 +34,19 @@ print(res != true)
 ```
 > true
 
-## Unary Operators
-These take a single value.
+## Prefix Unary Operators
+These take a single value and are prefixes.
 
 | Name | Operator | Example | Result |
 | --- | --- | --- | --- |
 | Not | ! | `!true` | `false` |
 | Negate | - | `-(2-3)` | `1` |
+
+## Postfix Unary Operators
+These take a single value and are postfixes
+
+| Name | Operator | Example | Result |
+| --- | --- | --- | --- |
 
 ## Conditional Operators
 
@@ -62,7 +68,11 @@ end
 > Hello world!
 
 ## Misc. Operators
-| Name | Operator | Description | Example |
+| Name | Operator | Description | Example | Result |
 | --- | --- | --- | --- |
-| End of statment | `;` | Define an end of a statement without making a new line. | `var i = 120; print(i)` |
-| Single line comment | `//` | Mark the rest of a line as a comment for the scripter. | `print("hello world!") // outputs to the screen` |
+| End of statment | `;` | Define an end of a statement without making a new line. | `var i = 120; print(i)` | `120.000000` |
+| Single line comment | `//` | Mark the rest of a line as a comment for the scripter. | `print("hello world!") // outputs to the screen` | `hello world!` |
+| Pre-Increment | ++ | increments a value and returns the new value | `var i = 1; print(++i)` | `2` |
+| Pre-Decrement | -- | decrements a value and returns the new value | `var i = 1; print(--i)` | `0` |
+| Post-Increment | ++ | increments a value and returns the previous value | `var i = 1; print(i++, ", ", i)` | `1.000000, 2.000000` |
+| Post-Decrement | -- | decrements a value and returns the previous value | `var i = 1; print(i--, ", ", i)` | `1.000000, 0.000000` |
