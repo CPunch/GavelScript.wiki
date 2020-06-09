@@ -41,12 +41,7 @@ These take a single value and are prefixes.
 | --- | --- | --- | --- |
 | Not | ! | `!true` | `false` |
 | Negate | - | `-(2-3)` | `1` |
-
-## Postfix Unary Operators
-These take a single value and are postfixes
-
-| Name | Operator | Example | Result |
-| --- | --- | --- | --- |
+| Length | # | `#{1,2,3,4,5,6,"hi",true}` | `8` |
 
 ## Conditional Operators
 

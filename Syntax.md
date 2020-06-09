@@ -5,7 +5,7 @@ List of topics covered in this section:
 - [Operators](Syntax%3A-Operators): +, -, /, * and other operators
 - [Control statements](Syntax%3A-Control-Statements): Loops, If statements, etc.
 - [Functions](Syntax%3A-Functions): Function definitions, C Functions, calling, returning, etc.
-- [Data Structures](Syntax%3A-Data-Structures): Tables :eyes:
+- [Data Structures](Syntax%3A-Tables): Explains how to create and use tables
 
 ## Examples
 
@@ -13,7 +13,7 @@ Factorial demo:
 ```
 function fact(num)
     local total = 1
-    for (var i = num; i > 1; i=i-1) do
+    for (var i = num; i > 1; i--) do
         total = total * i
     end
     return total

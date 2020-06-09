@@ -16,10 +16,10 @@ A full list of supported datatypes are:
 | DataType | Desc | Example |
 | --- | --- | --- |
 | Nil | The default value for any variable, represents an unsigned variable | nil |
-| Number | Any floating point number or integer | 1, 50, 3.14 |
+| Number | Any floating point number or integer | 1, 50, 3.14, 0xFF |
 | Boolean | Represents True or False | true, false |
 | String | A list of characters or words, used to represent text | "Hello world!" |
-| Table | A data stucture where keys match values | {1:"Hello", 2:"World!"} |
+| Table | A data stucture where keys match values | {"Hello", "World!"} |
 
 
 ## Scopes
