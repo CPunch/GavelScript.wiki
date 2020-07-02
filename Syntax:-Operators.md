@@ -7,6 +7,7 @@ These operators take two Number values and produce a Number result
 | Sub | - | `1 - 2` | `-1` |
 | Multiply | * | `1 * 2` | `2` |
 | Divide | / | `1 / 2` | `0.5` |
+| Modulus | % | `5 % 2` | `1` |
 
 Example:
 ```
