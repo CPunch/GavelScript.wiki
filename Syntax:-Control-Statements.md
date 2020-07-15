@@ -86,3 +86,22 @@ end
 > 1337le3t
 > helloworld!
 > 1hahahah
+
+You can also use these foreach loops for strings as well!
+
+```
+for (i, v in "hello world") do
+    print(v) // v is the character at i index
+end
+```
+> h
+> e
+> l
+> l
+> o
+>  
+> w
+> o
+> r
+> l
+> d

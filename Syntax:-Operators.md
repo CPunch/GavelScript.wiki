@@ -65,10 +65,11 @@ end
 
 ## Misc. Operators
 | Name | Operator | Description | Example | Result |
-| --- | --- | --- | --- |
-| End of statment | `;` | Define an end of a statement without making a new line. | `var i = 120; print(i)` | `120.000000` |
+| --- | --- | --- | --- | --- |
+| End of statment | `;` | Define an end of a statement without making a new line. | `var i = 120; print(i)` | `120` |
+| Concatenate strings| `..` | Concatenate strings/values efficently. | `"hello" .. ' ' .. "world! " .. 1337` | `hello world! 1337` |
 | Single line comment | `//` | Mark the rest of a line as a comment for the scripter. | `print("hello world!") // outputs to the screen` | `hello world!` |
-| Pre-Increment | ++ | increments a value and returns the new value | `var i = 1; print(++i)` | `2` |
-| Pre-Decrement | -- | decrements a value and returns the new value | `var i = 1; print(--i)` | `0` |
-| Post-Increment | ++ | increments a value and returns the previous value | `var i = 1; print(i++, ", ", i)` | `1.000000, 2.000000` |
-| Post-Decrement | -- | decrements a value and returns the previous value | `var i = 1; print(i--, ", ", i)` | `1.000000, 0.000000` |
+| Pre-Increment | `++` | increments a value and returns the new value | `var i = 1; print(++i)` | `2` |
+| Pre-Decrement | `--` | decrements a value and returns the new value | `var i = 1; print(--i)` | `0` |
+| Post-Increment | `++` | increments a value and returns the previous value | `var i = 1; print(i++, ", ", i)` | `1, 2` |
+| Post-Decrement | `--` | decrements a value and returns the previous value | `var i = 1; print(i--, ", ", i)` | `1, 0` |
