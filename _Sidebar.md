@@ -6,6 +6,7 @@
     * [Tables](./Syntax%3A-Tables)
     * [Variables](./Syntax%3A-Variables)
   * [C API](./C-API)
+    * [Running a Script](./C-API%3A-Running-a-Script)
     * [Setup](./C-API%3A-Setup)
 
 
